@@ -2,6 +2,7 @@
 """ Defines perimeter measuring function """
 
 
+import utils.transport
 import utils.session
 def island_perimeter(grid):
     """ Return Perimeter calculaton
